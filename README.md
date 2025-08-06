@@ -11,8 +11,8 @@ This project is a small reusable React component library with clear documentatio
 ## 🚀 Quick Start
 
 ```
-git clone ...
-cd ...
+git clone https://github.com/DianaKadimbekova/react-component-test.git
+cd react-component-test
 npm install
 npm run storybook
 ```
@@ -43,15 +43,15 @@ npm run storybook
 
 **Menu with 1-level items:**
 
-> ![alt text](image-4.png)
+> ![alt text](image-6.png)
 
 **Menu with nested items (Accordion):**
 
-> ![alt text](image-5.png)
+> ![alt text](image-4.png)
 
 ## 🖼 Storybook UI
 
 **Overall Storybook view with components:**
 
-> ![alt text](image-6.png)
+> ![alt text](image-7.png)
 

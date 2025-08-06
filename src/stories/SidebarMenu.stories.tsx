@@ -1,5 +1,5 @@
 import { useState } from "react";
-import type { Meta, StoryObj } from "@storybook/react";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 import {
   SidebarMenu,
   type SidebarMenuProps,
@@ -44,7 +44,7 @@ export const Default: Story = {
     const [open, setOpen] = useState(false);
     return (
       <>
-        <button onClick={() => setOpen(true)}>Открыть меню</button>
+        <button onClick={() => setOpen(true)}>Відкрити меню</button>
         <SidebarMenu {...args} isOpen={open} onClose={() => setOpen(false)} />
       </>
     );
@@ -59,7 +59,7 @@ export const WithTwoLevels: Story = {
     const [open, setOpen] = useState(true);
     return (
       <>
-        <button onClick={() => setOpen(true)}>Открыть меню</button>
+        <button onClick={() => setOpen(true)}>Відкрити меню</button>
         <SidebarMenu {...args} isOpen={open} onClose={() => setOpen(false)} />
       </>
     );
